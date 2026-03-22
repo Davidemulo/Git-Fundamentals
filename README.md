@@ -29,5 +29,13 @@ Version control is a system that helps track changes in files over time. It allo
 ---
 
 ## Git Rebase
+Git rebase moves your branch to a new base (usually the latest version of another branch) to keep history clean.
+
+### Command:
+```bash
+git rebase main
+```
+
+---
 
 ## Git Cherry-Pick
