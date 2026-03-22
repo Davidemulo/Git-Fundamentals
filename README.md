@@ -39,3 +39,9 @@ git rebase main
 ---
 
 ## Git Cherry-Pick
+Git cherry-pick allows you to pick a specific commit from another branch and apply it to your current branch.
+
+### Command:
+```bash
+git cherry-pick <commit-hash>
+```
