@@ -7,6 +7,13 @@ Version control is a system that helps track changes in files over time. It allo
 ---
 
 ## Difference Between Git and GitHub
+| Git | GitHub |
+|-----|--------|
+| A version control system | A cloud platform for hosting Git repositories |
+| Works locally on your computer | Works online |
+| Tracks changes in code | Helps with collaboration and sharing |
+
+---
 
 ## GitHub Alternatives
 
