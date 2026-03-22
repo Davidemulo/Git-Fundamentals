@@ -16,6 +16,11 @@ Version control is a system that helps track changes in files over time. It allo
 ---
 
 ## GitHub Alternatives
+- GitLab
+- Bitbucket
+- SourceForge
+
+---
 
 ## git fetch vs git pull
 
