@@ -23,6 +23,10 @@ Version control is a system that helps track changes in files over time. It allo
 ---
 
 ## git fetch vs git pull
+- **Git Fetch**: Downloads changes from a remote repository but does NOT apply them.
+- **Git Pull**: Downloads changes AND automatically merges them into your current branch.
+
+---
 
 ## Git Rebase
 
